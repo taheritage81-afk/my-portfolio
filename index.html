@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adeniyi Heritage | 3D Portfolio</title>
+
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Three.js for 3D Effects -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <!-- <img src="images.jpg"alt="c:\Users\user\Desktop\Heritage\IMG-20260125-WA0049.jpg"width="200"> -->
+  <!-- 3D Background Canvas -->
+  <div id="three-bg"></div>
+
+  <!-- Floating Particles -->
+  <div class="floating-particles"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-text">AH</span>
+      <div class="logo-3d"></div>
+    </div>
+    <div class="nav-links">
+      <a href="#home" class="nav-link">
+        <span class="nav-text">Home</span>
+        <div class="nav-dot"></div>
+      </a>
+      <a href="#about" class="nav-link">
+        <span class="nav-text">About</span>
+        <div class="nav-dot"></div>
+      </a>
+      <a href="#skills" class="nav-link">
+        <span class="nav-text">Skills</span>
+        <div class="nav-dot"></div>
+      </a>
+      <a href="#projects" class="nav-link">
+        <span class="nav-text">Projects</span>
+        <div class="nav-dot"></div>
+      </a>
+      <a href="#contact" class="nav-link">
+        <span class="nav-text">Contact</span>
+        <div class="nav-dot"></div>
+      </a>
+    </div>
+    <button class="theme-toggle">
+      <i class="fas fa-moon"></i>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">🚀 Future Game Developer</div>
+        <h1 class="hero-title">
+          <span class="gradient-text">Adeniyi Heritage</span>
+        </h1>
+        <div class="hero-subtitle">
+          <span class="typing-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-description">
+          Building immersive digital experiences at the intersection of code and creativity.
+          Currently shaping the future of gaming at 16.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <span>Hire Me</span>
+            <i class="fas fa-rocket"></i>
+          </a>
+          <a href="#projects" class="btn btn-secondary">
+            <span>View Projects</span>
+            <i class="fas fa-arrow-down"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <!-- 3D Cube -->
+        <div class="cube-container">
+          <div class="cube">
+            <div class="face front">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="face back">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="face right">
+              <i class="fas fa-paint-brush"></i>
+            </div>
+            <div class="face left">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div class="face top">
+              <i class="fas fa-cube"></i>
+            </div>
+            <div class="face bottom">
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+      <div class="arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="section-header">
+      <h2 class="section-title">
+        <span class="title-number">01</span>
+        About Me
+      </h2>
+      <div class="title-line"></div>
+    </div>
+    
+    <div class="about-container">
+      <div class="about-card">
+        <div class="about-image">
+          <div class="image-frame">
+            <div class="frame-border"></div>
+            <div class="image-content">
+              <div class="floating-elements">
+                <div class="element element-1"><i class="fab fa-rockstar"></i></div>
+                <div class="element element-2"><i class="fas fa-gamepad"></i></div>
+                <div class="element element-3"><i class="fas fa-code"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3>Creative Developer & Future Game Developer</h3>
+          <p class="about-text">
+            At 16, I'm already shaping my journey in the world of technology and gaming. 
+            Based in Abuja, I'm a Year 1 student at Lincoln University with a burning 
+            passion for game development.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <div class="stat-number">16</div>
+              <div class="stat-label">Years Old</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Rockstar Fan</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">GTA V</div>
+              <div class="stat-label">Favorite Game</div>
+            </div>
+          </div>
+          <div class="about-quote">
+            <i class="fas fa-quote-left"></i>
+            <p>I aim to revolutionize the gaming industry with innovative experiences that merge 
+               cutting-edge technology with compelling storytelling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="section-header">
+      <h2 class="section-title">
+        <span class="title-number">02</span>
+        My Skills
+      </h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="skills-container">
+      <div class="skill-orbital">
+        <!-- Central Sphere -->
+        <div class="skill-center">
+          <i class="fas fa-brain"></i>
+        </div>
+        
+        <!-- Orbiting Skill Cards -->
+        <div class="orbit orbit-1">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-html5"></i>
+            </div>
+            <div class="skill-info">
+              <h3>HTML5</h3>
+              <div class="skill-progress">
+                <div class="progress-bar" style="--progress: 95%">
+                  <span class="progress-value">95%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit orbit-2">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <div class="skill-info">
+              <h3>CSS3</h3>
+              <div class="skill-progress">
+                <div class="progress-bar" style="--progress: 90%">
+                  <span class="progress-value">90%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit orbit-3">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fab fa-js-square"></i>
+            </div>
+            <div class="skill-info">
+              <h3>JavaScript</h3>
+              <div class="skill-progress">
+                <div class="progress-bar" style="--progress: 85%">
+                  <span class="progress-value">85%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit orbit-4">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <div class="skill-info">
+              <h3>Game Design</h3>
+              <div class="skill-progress">
+                <div class="progress-bar" style="--progress: 80%">
+                  <span class="progress-value">80%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="section-header">
+      <h2 class="section-title">
+        <span class="title-number">03</span>
+        Projects
+      </h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-media">
+          <div class="project-image">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">3D</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Immersive 3D Portfolio</h3>
+          <p class="project-description">
+            A cutting-edge portfolio with interactive 3D elements and smooth animations.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link">
+              <i class="fas fa-external-link-alt"></i>
+              Live Demo
+            </a>
+            <a href="#" class="project-link">
+              <i class="fab fa-github"></i>
+              Code
+            </a>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-media">
+          <div class="project-image">
+            <div class="image-overlay"></div>
+          </div>
+          <div class="project-tags">
+            <span class="tag">Game Dev</span>
+            <span class="tag">WebGL</span>
+            <span class="tag">Creative</span>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Browser Game Engine</h3>
+          <p class="project-description">
+            A lightweight game engine for creating browser-based interactive experiences.
+          </p>
+          <div class="project-links">
+            <a href="#" class="project-link">
+              <i class="fas fa-external-link-alt"></i>
+              Play Now
+            </a>
+            <a href="#" class="project-link">
+              <i class="fab fa-github"></i>
+              Code
+            </a>
+          </div>
+        </div>
+        <div class="project-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="section-header">
+      <h2 class="section-title">
+        <span class="title-number">04</span>
+        Get In Touch
+      </h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-form-wrapper">
+        <form id="contactForm" class="contact-form">
+          <div class="form-group floating">
+            <input type="text" id="name" name="name" required>
+            <label for="name">Your Name</label>
+            <div class="focus-line"></div>
+          </div>
+          
+          <div class="form-group floating">
+            <input type="email" id="email" name="email" required>
+            <label for="email">Your Email</label>
+            <div class="focus-line"></div>
+          </div>
+          
+          <div class="form-group floating">
+            <textarea id="message" name="message" required></textarea>
+            <label for="message">Your Message</label>
+            <div class="focus-line"></div>
+          </div>
+          
+          <button type="submit" class="btn-submit">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+            <div class="submit-glow"></div>
+          </button>
+        </form>
+        
+        <div class="contact-particles">
+          <div class="particle"></div>
+          <div class="particle"></div>
+          <div class="particle"></div>
+        </div>
+      </div>
+
+      <div class="contact-info">
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3>Location</h3>
+          <p>Abuja, Nigeria</p>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fas fa-university"></i>
+          </div>
+          <h3>Education</h3>
+          <p>Lincoln University<br>Year 1 Student</p>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fab fa-rockstar"></i>
+          </div>
+          <h3>Inspiration</h3>
+          <p>Rockstar Games<br>GTA V Enthusiast</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <div class="logo-3d-small"></div>
+        <span class="logo-text">Adeniyi Heritage</span>
+      </div>
+      
+      <div class="footer-social">
+        <a href="#" class="social-link">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="#" class="social-link">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="#" class="social-link">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="#" class="social-link">
+          <i class="fab fa-codepen"></i>
+        </a>
+      </div>
+      
+      <p class="footer-copyright">
+        &copy; 2026 Adeniyi Heritage. All rights reserved. 
+        <span class="footer-glow">Future Game Developer</span>
+      </p>
+      
+      <div class="footer-scroll-top">
+        <button id="scrollTop" class="scroll-top-btn">
+          <i class="fas fa-chevron-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
